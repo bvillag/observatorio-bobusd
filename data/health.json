@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T00:27:19Z",
+ "generated": "2026-12-30T00:37:23Z",
  "services": {
   "bobusd-collector": {
    "active": "active",
    "sub": "running",
    "since": "Tue 2026-12-29 22:54:11 UTC",
    "restarts": 0,
-   "memory_mb": 30.6,
+   "memory_mb": 31.3,
    "result": "success",
    "rss_mb": 35.5
   },
@@ -22,22 +22,22 @@
  },
  "db": {
   "exists": true,
-  "size_mb": 5744.6,
-  "rows": 127209,
-  "last_ts": "2026-12-30T00:26:11+00:00"
+  "size_mb": 5745.0,
+  "rows": 127219,
+  "last_ts": "2026-12-30T00:36:11+00:00"
  },
  "disk": {
   "free_gb": 80.7,
   "used_pct": 15.8
  },
- "uptime_h": 1.6,
+ "uptime_h": 1.7,
  "load": [
-  0.16,
-  0.03,
+  0.08,
+  0.02,
   0.01
  ],
  "reboot_required": false,
  "last_publish_error": null,
  "collector_deploy": true,
- "ts_unix": 1798590439
+ "ts_unix": 1798591043
 }
